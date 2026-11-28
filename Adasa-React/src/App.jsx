@@ -7,6 +7,7 @@ import Home from './Combonents/Pages/Home/Home.jsx'
 import { createBrowserRouter, RouterProvider } from 'react-router'
 import Layout from './Combonents/Layout/Layout.jsx'
 import Articleindetails from './Combonents/FixedCombonents/Articlesummary/Articleindetails.jsx'
+import Pagenotfound from './Combonents/Pages/Pagenotfound/Pagenotfound.jsx'
 
 export default function App() {
   const Routes = createBrowserRouter(
@@ -16,7 +17,8 @@ export default function App() {
       {path:"/home",element:<Home/>},
       {path:"/blog",element:<Blog/>},
       {path:"/article/:slug",element:<Articleindetails/>},
-      {path:"/About",element:<About/>}
+      {path:"/About",element:<About/>},
+      {path:"*",element:<Pagenotfound/>}
       ]},
     ]
   )
