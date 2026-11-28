@@ -116,7 +116,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="pt-15 w-full flex flex-col items-center bg-[#09090B] pt-20 pb-10">
+      <section className=" w-full flex flex-col items-center bg-[#09090B] pt-20 pb-10">
         <div className=" p-3 border w-40 border-amber-500 rounded-full flex justify-center items-center gap-3.5 bg-[#fe5d003b]">
           <div className="flex gap-1.5">
             <div className="animate-pulse w-1.5 h-1.5 bg-amber-300 rounded-full"></div>
