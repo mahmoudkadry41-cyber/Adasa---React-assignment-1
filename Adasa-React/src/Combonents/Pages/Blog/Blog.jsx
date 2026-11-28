@@ -54,7 +54,7 @@ export default function Blog() {
 
   return (
     <section className="blogHeroSection w-full">
-      <div className="container1 w-[50%] min-h-100  flex flex-col justify-center items-center m-auto">
+      <div className="container1 w-[92%] md:w-[75%] lg:w-[50%] min-h-100  flex flex-col justify-center items-center m-auto">
         <div className=" w-40 p-3 border border-amber-500 rounded-full flex justify-center items-center gap-3.5 bg-[#fe5d003b]">
           <div className="flex gap-1.5 justify-center items-center">
             <div className="animate-pulse w-1.5 h-1.5 bg-amber-300 rounded-full"></div>
@@ -73,7 +73,7 @@ export default function Blog() {
         </p>
       </div>
       <div className="searchAndFelterd w-full ">
-        <div className="w-[92%] md:w-[85%] lg:w-[80%] min-h-15 bg-[#0A0A0A] m-auto flex justify-between items-center">
+        <div className="w-[92%] md:w-[85%] lg:w-[80%] min-h-15 bg-[#0A0A0A] m-auto flex justify-between items-center flex-col lg:flex-row gap-4 p-3">
           <input
             type="search"
             value={searchQuery}
@@ -81,10 +81,10 @@ export default function Blog() {
               setSearchQuery(e.target.value);
               setCurrentPage(1)
             }}
-            className="text-white placeholder:text-[#696766] border-2 border-[#3a3837] focus:outline-none focus:border-amber-500 duration-300 w-93 h-10 rounded-sm bg-[#161616]"
+            className="text-white w-full lg:w-93 px-3 placeholder:text-[#696766] border-2 border-[#3a3837] focus:outline-none focus:border-amber-500 duration-300 h-10 rounded-sm bg-[#161616]"
             placeholder="ابحث في المقالات..."
           />
-          <div className="flex gap-2">
+          <div className="flex flex-wrap gap-3 items-center">
             {articscategory.map((category) => {
               return (
                 <Filterblogbutton
@@ -101,7 +101,7 @@ export default function Blog() {
           </div>
         </div>
       </div>
-      <div className="articlesummary w-full mt-4 ">
+      <div className="articlesummary w-full mt-4  ">
         <div className="w-[92%] md:w-[85%] lg:w-[80%] min-h-15 m-auto flex justify-between">
           <p className="text-[#696766] text-xl">
             عرض <span className="text-white">{filteredPostes.length}</span>{" "}
@@ -109,15 +109,15 @@ export default function Blog() {
           </p>
           <div className="p-1 h-full bg-[#161616] flex gap-3 rounded-xl">
             <div className="  p-2 rounded-lg  active:bg-amber-500 ">
-              <i class="fa-solid fa-list text-xl text-[#696766]"></i>
+              <i className="fa-solid fa-list text-xl text-[#696766]"></i>
             </div>
             <div className="  p-2 rounded-lg  active:bg-amber-500">
-              <i class="fa-solid fa-table-cells-large text-xl text-[#696766]"></i>
+              <i className="fa-solid fa-table-cells-large text-xl text-[#696766]"></i>
             </div>
           </div>
         </div>
       </div>
-      <div className="articlesummaies w-[92%] md:w-[85%] lg:w-[80%] grid grid-cols-3  m-auto gap-4">
+      <div className="articlesummaies w-[92%] md:w-[85%] lg:w-[80%] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3  m-auto gap-4">
         {currentPosts.map((post) => {
           return (
             <Articlesummary

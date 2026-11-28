@@ -27,24 +27,24 @@ export default function About() {
             المصورين على تنمية مهاراتهم من خلال محتوى عالي الجودة.
           </p>
         </div>
-        <div className=" flex justify-center items-center gap-3 p-6 mb-10 ">
-          <div className="bg-[#171716] w-35 h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
-            <i class="fa-solid fa-people-group text-amber-600 text-3xl "></i>
+        <div className="grid grid-cols-2 sm:grid-cols-4 items-center gap-3 p-6 mb-10 w-[92%] md:w-[85%] lg:w-[80%]">
+          <div className="bg-[#171716]  h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
+            <i className="fa-solid fa-people-group text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center">+2مليون</span>
             <span className="text-sm text-[#635f5d]">قارئ شهريا</span>
           </div>
-          <div className="bg-[#171716] w-35 h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
-            <i class="fa-regular fa-newspaper text-amber-600 text-3xl "></i>
+          <div className="bg-[#171716]  h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
+            <i className="fa-regular fa-newspaper text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center">+500</span>
             <span className="text-sm text-[#635f5d]">مقالة منشورة</span>
           </div>
-          <div className="bg-[#171716] w-35 h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
-            <i class="fa-solid fa-pen-nib text-amber-600 text-3xl "></i>
+          <div className="bg-[#171716] h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
+            <i className="fa-solid fa-pen-nib text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center">+50</span>
             <span className="text-sm text-[#635f5d]">كاتب خبير</span>
           </div>
-          <div className="bg-[#171716] w-35 h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
-            <i class="fa-solid fa-book-open text-amber-600 text-3xl "></i>
+          <div className="bg-[#171716] h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
+            <i className="fa-solid fa-book-open text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center">+15</span>
             <span className="text-sm text-[#635f5d]">تصنيف</span>
           </div>
@@ -61,9 +61,9 @@ export default function About() {
           المبادئ التي توجه كل ما نقوم بإنشائه
         </p>
 
-        <div className="w-[92%] md:w-[85%] lg:w-[80%]  flex justify-center items-center gap-4">
-          <div className="bg-[#171716] w-65 h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
-            <i class="fa-solid fa-bullseye text-amber-600 text-3xl "></i>
+        <div className="w-[92%] md:w-[85%] lg:w-[80%]  grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="bg-[#171716] h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
+            <i className="fa-solid fa-bullseye text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center group-hover:text-amber-600 duration-300">
               الجودة اولا
             </span>
@@ -71,8 +71,8 @@ export default function About() {
               محتوى مدروس ومكتوب بخبرة
             </span>
           </div>
-          <div className="bg-[#171716] w-65 h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
-            <i class="fa-solid fa-bolt text-amber-600 text-3xl "></i>
+          <div className="bg-[#171716]h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
+            <i className="fa-solid fa-bolt text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center group-hover:text-amber-600 duration-300">
               تركيز عملي
             </span>
@@ -80,8 +80,8 @@ export default function About() {
               أمثلة واقعية يمكنك تطبيقها اليوم
             </span>
           </div>
-          <div className="bg-[#171716] w-65 h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
-            <i class="fa-solid fa-handshake text-amber-600 text-3xl "></i>
+          <div className="bg-[#171716] h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
+            <i className="fa-solid fa-handshake text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center group-hover:text-amber-600 duration-300">
               المجتمع
             </span>
@@ -89,8 +89,8 @@ export default function About() {
               تعلم مع آلاف المصورين
             </span>
           </div>
-          <div className="bg-[#171716] w-65 h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
-            <i class="fa-solid fa-arrows-rotate text-amber-600 text-3xl "></i>
+          <div className="bg-[#171716] h-35 border border-[#635f5d] flex flex-col justify-center gap-3 items-center p-3 rounded-2xl group duration-300 hover:bg-[#2D2113] hover:border-amber-600">
+            <i className="fa-solid fa-arrows-rotate text-amber-600 text-3xl "></i>
             <span className="text-white font-bold text-center group-hover:text-amber-600 duration-300">
               دائماً محدث
             </span>
@@ -116,7 +116,7 @@ export default function About() {
             المجتمع.
           </p>
         </div>
-        <div className="w-[92%] md:w-[85%] lg:w-[80%] grid grid-cols-3 gap-4 pb-5">
+        <div className="w-[92%] md:w-[85%] lg:w-[80%] grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 pb-5">
           {posts.map((post) => (
             <Authorcard
               img={post.image}

@@ -15,7 +15,7 @@ export default function Authorcard(
   category,}
 ) {
   return (
-          <div className="bg-[#171716] w-75 h-75 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
+          <div className="bg-[#171716] w-full min-h-35 border border-[#635f5d] flex flex-col justify-between items-center p-3 rounded-2xl">
             <div className='bg-gray-800 w-35 h-35 rounded-full overflow-hidden border-4 border-gray-600'>
                 <img src={avatar} alt="" className='w-full h-full object-cover object-top' />
             </div>

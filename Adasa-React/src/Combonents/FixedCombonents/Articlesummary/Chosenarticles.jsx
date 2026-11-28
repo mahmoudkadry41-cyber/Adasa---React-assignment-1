@@ -14,7 +14,7 @@ export default function Chosenarticles({
 }) {
 
   return (
-    <article className="bg-[#161616]   rounded-2xl border border-[#3a3837] overflow-hidden relative group flex justify-between">
+    <article className="bg-[#161616] rounded-2xl border border-[#3a3837] overflow-hidden relative group flex flex-col md:flex-row justify-between">
           <div className="h-full w-150 overflow-hidden">
           <img
             src={img}

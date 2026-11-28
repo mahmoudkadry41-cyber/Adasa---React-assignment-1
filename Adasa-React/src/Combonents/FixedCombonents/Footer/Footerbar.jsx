@@ -6,7 +6,7 @@ export default function Footerbar() {
   return (
     <div className="w-full bg-[#161616] ">
       <div className="upperfooter w-full border-b border-[#525050]">
-        <div className=" m-auto w-[92%] md:w-[85%] lg:w-[80%] grid grid-cols-4 gap-2 ">
+        <div className=" m-auto w-[92%] md:w-[85%] lg:w-[80%] grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2 ">
           <div className=" h-full  p-3 flex flex-col justify-between gap-3">
             <div className="flex flex-row justify-start items-center h-17 gap-3">
               <Link to={`/home`} className="flex justify-center items-center rounded-2xl text-[18px] font-bold text-white bg-amber-500 w-12 h-12 cursor-pointer transition duration-300 whitespace-nowrap hover:scale-110">

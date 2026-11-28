@@ -28,8 +28,8 @@ export default function Home() {
   }, [])
   return (
     <div className="Home">
-      <section className="Herosection w-full min-h-screen ">
-        <div className="container1 w-[50%] h-125  flex flex-col justify-between items-center m-auto">
+      <section className="Herosection w-full min-h-screen flex justify-center items-center">
+        <div className="w-[92%] md:w-[85%] lg:w-[70%] flex flex-col justify-center items-center h-full gap-8 md:gap-12 py-12 ">
           <div className="p-3 border border-amber-500 rounded-full flex justify-center items-center gap-3.5 bg-[#fe5d003b]">
             <div className="flex gap-1.5">
               <div className="animate-pulse w-1.5 h-1.5 bg-amber-300 rounded-full"></div>
@@ -46,33 +46,33 @@ export default function Home() {
             انغمس في أسرار المحترفين ونصائح عملية لتطوير مهاراتك في التصوير.
           </p>
           <div className="w-full  flex justify-center items-center gap-5">
-            <Link to={'/blog'} className="group rounded-full text-[14px] font-bold text-white bg-amber-500 p-3 h-12 cursor-pointer transition duration-300 whitespace-nowrap hover:-translate-y-1">
+            <Link to={'/blog'} className="w-50 flex justify-center items-center group rounded-full text-[14px] font-bold text-white bg-amber-500 p-3 h-12 cursor-pointer transition duration-300 whitespace-nowrap hover:-translate-y-1">
               استكشف المقالات{" "}
               <i className="fa-solid fa-arrow-left group-hover:-translate-x-1 duration-300"></i>
             </Link>
-            <Link to={'/about'} className="group rounded-full text-[14px] font-bold text-white bg-transparent p-3 h-12 cursor-pointer transition duration-300 whitespace-nowrap hover:-translate-y-1 border border-[#8f8c8c]">
+            <Link to={'/about'} className=" w-50 flex justify-center items-center group rounded-full text-[14px] font-bold text-white bg-transparent p-3 h-12 cursor-pointer transition duration-300 whitespace-nowrap hover:border-amber-500 hover:bg-[#2B180A] border border-[#8f8c8c]">
               <i className="fa-solid fa-circle-exclamation"></i> اعرف المزيد
             </Link>
           </div>
-          <div className="w-full flex justify-around">
-            <div className="flex flex-col justify-around items-center bg-[#161513] rounded-2xl border border-[#262626] h-25 w-25 p-3 hover:scale-110 duration-300">
-              <i className="fa-solid fa-book text-[#FF6900] text-2xl"></i>
-              <p className="text-[#7F5317] font-bold text-2xl">+50</p>
+          <div className="w-full grid grid-cols-2 sm:grid-cols-4 gap-4">
+            <div className="flex flex-col justify-center items-center gap-4 bg-[#161513] rounded-2xl border border-[#262626] h-45 w-full p-3 hover:scale-110 duration-300">
+              <i className="fa-solid fa-book text-[#FF6900] text-4xl"></i>
+              <p className="text-[#7F5317] font-bold text-4xl">+50</p>
               <p className="text-[#737373] text-sm">مقالة</p>
             </div>
-            <div className="flex flex-col justify-between items-center bg-[#161513] rounded-2xl border border-[#262626] h-25 w-25 p-3 hover:scale-110 duration-300">
+            <div className="flex flex-col justify-center items-center bg-[#161513] rounded-2xl border border-[#262626] h-45 w-full p-3 hover:scale-110 duration-300">
               <i className="fa-solid fa-people-line text-[#FF6900] text-2xl"></i>
-              <p className="text-[#7F5317] font-bold text-2xl">+10ألف</p>
+              <p className="text-[#7F5317] font-bold text-4xl">+10ألف</p>
               <p className="text-[#737373] text-sm">قارئ</p>
             </div>
-            <div className="flex flex-col justify-between items-center bg-[#161513] rounded-2xl border border-[#262626] h-25 w-25 p-3 hover:scale-110 duration-300">
+            <div className="flex flex-col justify-center items-center gap-4 bg-[#161513] rounded-2xl border border-[#262626] h-45 w-full p-3 hover:scale-110 duration-300">
               <i className="fa-solid fa-folder-open text-[#FF6900] text-2xl"></i>
-              <p className="text-[#7F5317] font-bold text-2xl">4</p>
+              <p className="text-[#7F5317] font-bold text-4xl">4</p>
               <p className="text-[#737373] text-sm">تصنيفات</p>
             </div>
-            <div className="flex flex-col justify-between items-center bg-[#161513] rounded-2xl border border-[#262626] h-25 w-25 p-3 hover:scale-110 duration-300">
+            <div className="flex flex-col justify-center items-center gap-4 bg-[#161513] rounded-2xl border border-[#262626] h-45 w-full p-3 hover:scale-110 duration-300">
               <i className="fa-solid fa-pen-nib text-[#FF6900] text-2xl"></i>
-              <p className="text-[#7F5317] font-bold text-2xl">6</p>
+              <p className="text-[#7F5317] font-bold text-4xl">6</p>
               <p className="text-[#737373] text-sm">كاتب</p>
             </div>
           </div>
@@ -124,13 +124,13 @@ export default function Home() {
           </div>
           <span className="text-white text-sm font-bold w-">التصنيفات</span>
         </div>
-        <h2 className="text-white text-[45px] font-bold ">
+        <h2 className="text-white text-[45px] font-bold text-center ">
           استكشف حسب الموضوع{" "}
         </h2>
         <p className="text-[#525050] text-2xl">
           اعثر على محتوى مصمم حسب اهتماماتك
         </p>
-        <div className="grid grid-cols-4 w-[92%] md:w-[85%] lg:w-[80%] gap-5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 mt-6 w-[92%] md:w-[85%] lg:w-[80%] gap-5">
           {articscategory.map((category) => {
             return (
               <Homepagefilteration
@@ -148,18 +148,18 @@ export default function Home() {
               <div className="animate-pulse w-1.5 h-1.5 bg-amber-300 rounded-full"></div>
               <div className="animate-ping w-1.5 h-1.5 bg-amber-300 rounded-full"></div>
             </div>
-            <span className="text-white text-sm font-bold">مميز</span>
+            <span className="text-white text-sm font-bold">الاحدث</span>
           </div>
-          <h2 className="text-white text-[45px] font-bold">مقالات مختارة</h2>
-          <div className="flex justify-between items-center pt-4 pb-8">
-            <p className="text-[#525050]">محتوى منقى لبدء رحلة تعلمك</p>
+          <h2 className="text-white text-[45px] font-bold">احدث المقالات</h2>
+          <div className="flex flex-wrap justify-between items-center pt-4 pb-8">
+            <p className="text-[#525050]">محتوى جديد طازج من المطبعة</p>
             <button className="p-3 bg-amber-500 rounded-2xl group hover:-translate-y-1 duration-300">
-              <span>عرض الكل</span>
+              <span>عرض جميع المقالات</span>
               <i class="duration-300 fa-solid fa-angle-left group-hover:-translate-x-1"></i>{" "}
             </button>
           </div>
         </div>
-        <div className="w-[92%] md:w-[85%] lg:w-[80%] m-auto grid grid-cols-3 pb-10 gap-3">
+        <div className="w-[92%] md:w-[85%] lg:w-[80%] m-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 pb-10 gap-3">
           {newestPosts.map((post)=>
             <Articlesummary
                           img={post.image}
